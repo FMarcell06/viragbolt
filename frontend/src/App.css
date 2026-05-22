@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-image: url(/fokep.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-height: 50px;
+    padding: 10px;
+    width: 100%;
+    margin:0 auto;
+    background-color: rgba(183, 112, 64, 0.75);
+    font-weight: bold;
+    color: white;
+    gap: 5px;
+}
+
+.form{
+    display: flex;
+    height: 30px;
+}
+
+.cegnev{
+    color: white;
+    text-align: right;
+}
+
+.content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    background-color: rgba(0, 0, 0, 0.5);
+    gap: 10px;
+    height: 350px;
+    max-width: 500px;
+    color: white;
+    margin: auto;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.categ{
+    font-weight: bold;
+    text-decoration: underline;
+    cursor: pointer;
+    letter-spacing: 5px;
+}
+
+
+.footer{
+    display: flex;
+    align-items: center;
+    justify-content:center;
+    max-height: 50px;
+    padding: 10px;
+    width: 100%;
+    margin-top: auto;
+    background-color: rgba(183, 112, 64, 0.75);
+    color:white;
+    gap: 5px;
+}
+
+.kategnev{
+    text-align-last: left;
+}
+
+.viragok{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 80%;
+    margin: auto;
+    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 10px;
+    gap: 20px;
+    color: white;
+}
+
+.virag{
+    display: flex;
+    gap: 10px;
+}
+
+.kep{
+    max-height: 100%;
+    max-width: 50%;
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: justify;
+}
+
+.adatok{
+    display: flex;
+    justify-content: space-between;
+}
+
+@media screen and (max-width: 750px) {
+
+    .virag{
+        flex-wrap: wrap;
+    }
+
+    .kep{
+        max-width: 100%;
+        margin: auto;
+    }
+    
+}
